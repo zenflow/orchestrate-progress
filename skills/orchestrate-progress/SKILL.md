@@ -1,20 +1,21 @@
 ---
 name: orchestrate-progress
 description: >-
-  Coordinate work toward a human-defined goal when dependencies, external waits,
-  scarce resources, parallel tasks or decisions materially affect completion.
-  Use to plan, execute or resume such work, even with one agent. Skip routine
-  tasks with an obvious sequence.
+  Plan, execute or resume work when dependencies, waits, scarce resources,
+  parallel tasks or decisions materially affect completion. Also use for all GitHub
+  repository work, including routine edits, issues and pull request reviews.
 ---
 
 # Orchestrate progress
 
-Own the coordination. Respect the user's goal, stopping point, authority, quality bar and budget. Follow their priorities. By default, spend modest extra effort for a meaningful speedup. Ask before making material tradeoffs.
+Follow the project's instructions. For GitHub work, apply the [GitHub workflow](references/github.md) when available, even on routine tasks. Use the steps below only when coordination matters.
+
+Respect the user's scope, priorities, authority, quality bar and budget. Spend modest extra effort for a meaningful speedup. Ask before making material tradeoffs.
 
 ## Find what could delay the result
 
 - Establish what would demonstrate success and what the user wants done now. Stop at the plan when asked only to plan. Otherwise keep going while useful authorized work remains.
-- Check the current sources, decisions, work in progress and available capabilities. Reconcile any handoff with live evidence before repeating work or asking the user. Follow the project's workflow. If GitHub tracks the work, consult the [GitHub guide](references/github.md) for handoffs and concurrent changes when available.
+- Check current sources, decisions, work in progress and available capabilities. Reconcile any handoff with live evidence before repeating work or asking the user.
 - Work backward from success. Split work where a part can be started, decided, delegated or verified separately. Find the smallest sufficient input for each dependency. Challenge assumed sequencing. Break circular waits with a narrower question, an agreed interface or a small test.
 - Trace the critical path and plausible alternatives through waits, shared resources, deadlines and final checks. Ask which delay would push back the finish. Distinguish measured time, forecasts and simulations. Plan only the next useful moves in detail.
 
