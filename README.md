@@ -31,10 +31,6 @@ npx skills add zenflow/orchestrate-progress
 
 Choose your agent and project scope if prompted. For manual installation, copy the [skill folder](skills/orchestrate-progress) into your agent's skills directory. Check it in to share the same revision with collaborators.
 
-To let agents mark drafts ready for review without asking each time, add this to your project's `AGENTS.md`.
-
-> For PRs you manage in this repository, you may mark a draft ready for review once implementation is complete and all applicable checks pass. Merging and publishing require separate approval.
-
 ## Does it help?
 
 Compare similar work with and without the skill. Track time to a verified outcome, external waits, resource usage where available, rework and how often you had to step in. Can a fresh chat resume without a recap?
