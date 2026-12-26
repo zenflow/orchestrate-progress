@@ -21,6 +21,8 @@ Search first. Where GitHub Issues is the backlog, reuse one issue per outcome ac
 
 Review the full diff against the intended base. Give the reviewer the outcome, evidence, unresolved risks and anything they need to check. Reference the issue. Use `Closes #123` only if merging resolves the entire issue.
 
+When handing off completed work for review, respect requests to keep the PR in draft. Otherwise, confirm the PR is still a draft and all applicable checks passed on the current head. Mark it ready for review if authorized, or ask once for that permission. Verify the result on GitHub before reporting success or retrying. If blocked, say which PR remains in draft and why.
+
 Respect merge and publication permissions separately. Before merging, check the latest base, approved revision and required checks. Test how the combined changes interact. Revisit approval when material changes invalidate the review. After merging, verify the resulting state and any expected deployment or release. Keep remaining work open when a device test, review or external outcome is still pending.
 
 ## Hand off across chats
