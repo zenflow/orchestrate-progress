@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" viewBox="0 0 384 280" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" font-size="16">
   <title id="title">Two builds, one build runner and one test device</title>
-  <desc id="desc">Starting with B takes 24 minutes. Starting with A takes 16 because its 10-minute test runs while B builds. Both schedules use the same single build runner and single test device.</desc>
+  <desc id="desc">Starting with A takes 24 minutes. Starting with B takes 16 because its ten-minute test runs while A builds. Both schedules use one build runner and one test device.</desc>
   <style>
     svg { fill: #15243a }
     .panel { fill: #f5f8fc }
     .grid { stroke: #d9e1eb }
     .ticks { fill: #526176 }
-    .a { fill: #00745f }
-    .b { fill: #305fc0 }
+    .b { fill: #00745f }
+    .a { fill: #305fc0 }
     .label { fill: white }
     .savings { color: #00745f }
     @media (prefers-color-scheme: dark) {
@@ -15,8 +15,8 @@
       .panel { fill: #151c26 }
       .grid { stroke: #313d4d }
       .ticks { fill: #a9b8cd }
-      .a { fill: #54dec0 }
-      .b { fill: #91baff }
+      .b { fill: #54dec0 }
+      .a { fill: #91baff }
       .label { fill: #102233 }
       .savings { color: #54dec0 }
     }
@@ -31,21 +31,21 @@
       <text x="-60" y="20">Build</text>
       <text x="-60" y="55">Test</text>
     </g>
-    <g id="build-a">
-      <rect class="a" width="24" height="28" rx="4"/>
-      <text class="label" x="12" y="20">A</text>
-    </g>
-    <g id="test-a">
-      <rect class="a" width="120" height="28" rx="4"/>
-      <text class="label" x="60" y="20">A · 10 min</text>
-    </g>
     <g id="build-b">
-      <rect class="b" width="144" height="28" rx="4"/>
-      <text class="label" x="72" y="20">B · 12 min</text>
-    </g>
-    <g id="test-b">
       <rect class="b" width="24" height="28" rx="4"/>
       <text class="label" x="12" y="20">B</text>
+    </g>
+    <g id="test-b">
+      <rect class="b" width="120" height="28" rx="4"/>
+      <text class="label" x="60" y="20">B · 10 min</text>
+    </g>
+    <g id="build-a">
+      <rect class="a" width="144" height="28" rx="4"/>
+      <text class="label" x="72" y="20">A · 12 min</text>
+    </g>
+    <g id="test-a">
+      <rect class="a" width="24" height="28" rx="4"/>
+      <text class="label" x="12" y="20">A</text>
     </g>
   </defs>
   <rect class="panel" width="384" height="280" rx="12"/>
@@ -54,24 +54,24 @@
     <text x="18" y="28">Without the skill</text>
     <text x="366" y="28" text-anchor="end">24 min</text>
     <text x="18" y="167">With the skill</text>
-    <text x="366" y="167" text-anchor="end" class="a">16 min</text>
+    <text x="366" y="167" text-anchor="end" class="b">16 min</text>
   </g>
   <g transform="translate(78 42)">
     <use href="#frame"/>
     <g text-anchor="middle" font-weight="650">
-      <use href="#build-b"/>
-      <use href="#build-a" x="144"/>
-      <use href="#test-b" x="144" y="35"/>
-      <use href="#test-a" x="168" y="35"/>
+      <use href="#build-a"/>
+      <use href="#build-b" x="144"/>
+      <use href="#test-a" x="144" y="35"/>
+      <use href="#test-b" x="168" y="35"/>
     </g>
   </g>
   <g transform="translate(78 181)">
     <use href="#frame"/>
     <g text-anchor="middle" font-weight="650">
-      <use href="#build-a"/>
-      <use href="#build-b" x="24"/>
-      <use href="#test-a" x="24" y="35"/>
-      <use href="#test-b" x="168" y="35"/>
+      <use href="#build-b"/>
+      <use href="#build-a" x="24"/>
+      <use href="#test-b" x="24" y="35"/>
+      <use href="#test-a" x="168" y="35"/>
     </g>
     <g class="savings" fill="currentColor">
       <text x="240" y="28" text-anchor="middle" font-size="14" font-weight="650">8 min saved</text>

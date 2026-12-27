@@ -1,14 +1,10 @@
 # Orchestrate Progress
 
-An [agent skill](https://agentskills.io/) that optimizes for the **critical path** — the chain of tasks that determines how soon you can finish.
+An [agent skill](https://agentskills.io/) that optimizes for the **[critical path](https://www.apm.org.uk/resources/what-is-project-management/what-is-scheduling-in-project-management/#:~:text=The%20critical%20path%20approach)** — the chain of tasks that determines how soon you can finish.
 
-Two builds. One runner. One test device. **Which build goes first?**
+**Example** — Two builds share a runner and a test device. Why build B first when A takes longer? B’s ten-minute test runs while A builds. **Same work. A third less time.**
 
-![Starting with B takes 24 minutes. Starting with A takes 16. Both schedules use the same runner and test device.](assets/build-order.svg)
-
-Both schedules overlap work. In this example, starting with A moves its ten-minute test off the critical path. It runs while B builds.
-
-**Same work. A third less time.**
+![Starting with A takes 24 minutes. Starting with B takes 16. Both schedules overlap builds and tests on the same hardware.](assets/build-order.svg)
 
 The [skill](skills/orchestrate-progress/SKILL.md) works with one agent or a team. No tracker required. Scheduled wake-ups, exclusive access and crash recovery depend on the host.
 
