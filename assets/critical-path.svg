@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" viewBox="0 0 372 370" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" font-size="16">
+  <title id="title">Two builds, one test device</title>
+  <desc id="desc">The same five tasks take 30 minutes in sequence and 15 in this example.
+    Start both builds and set up the device together. Test A from minute 8 to 11
+    and B from minute 12 to 15. Build B and its test form the critical path.</desc>
+  <style>
+    svg { fill: #172337 }
+    .paper { fill: #f6f8fb }
+    .grid { stroke: #d9e1eb }
+    .ticks { fill: #526176 }
+    .serial { fill: #74849b }
+    .overlap { color: #2273bb }
+    .critical { color: #00775e }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #f0f6fc }
+      .paper { fill: #151c26 }
+      .grid { stroke: #313d4d }
+      .ticks { fill: #a9b8cd }
+      .serial { fill: #94a3b8 }
+      .overlap { color: #74baff }
+      .critical { color: #53dbb4 }
+    }
+  </style>
+  <defs>
+    <g id="axis">
+      <path class="grid" d="M0 -11v114 M45 -11v114 M90 -11v114 M135 -11v114 M180 -11v114 M225 -11v114 M270 -11v114"/>
+      <g class="ticks" font-size="15" text-anchor="middle" transform="translate(0 121)">
+        <text>0</text><text x="45">5</text><text x="90">10</text><text x="135">15</text>
+        <text x="180">20</text><text x="225">25</text><text x="270">30</text>
+      </g>
+      <g transform="translate(-68 6)">
+        <text>Build A</text>
+        <text y="23">Build B</text>
+        <text y="46">Setup</text>
+        <text y="69">Test A</text>
+        <text y="92">Test B</text>
+      </g>
+    </g>
+    <!-- Nine units per minute. Both schedules reuse the same tasks. -->
+    <rect id="build-a" width="72" height="14" rx="3" y="-7"/>
+    <rect id="build-b" width="108" height="14" rx="3" y="16"/>
+    <rect id="setup" width="36" height="14" rx="3" y="39"/>
+    <rect id="test" width="27" height="14" rx="3" y="-7"/>
+  </defs>
+  <rect class="paper" width="372" height="370" rx="12"/>
+  <g font-size="18" font-weight="700">
+    <text x="16" y="29">Without the skill</text>
+    <text x="355" y="29" text-anchor="end">30 min</text>
+    <text x="16" y="211">With the skill</text>
+    <text class="critical" fill="currentColor" x="355" y="211" text-anchor="end">15 min</text>
+  </g>
+  <path class="grid" d="M16 185h340"/>
+  <g transform="translate(84 51)">
+    <use href="#axis"/>
+    <g class="serial">
+      <use href="#build-a"/>
+      <use href="#build-b" x="72"/>
+      <use href="#setup" x="180"/>
+      <use href="#test" x="216" y="69"/>
+      <use href="#test" x="243" y="92"/>
+    </g>
+  </g>
+  <g transform="translate(84 233)">
+    <use href="#axis"/>
+    <g fill="currentColor" class="overlap">
+      <use href="#build-a"/>
+      <use href="#setup"/>
+      <path d="M72 0v69" stroke="currentColor" stroke-dasharray="3 2"/>
+      <use href="#test" x="72" y="69"/>
+    </g>
+    <g fill="currentColor" class="critical">
+      <use href="#build-b"/>
+      <path d="M108 23v69" stroke="currentColor" stroke-dasharray="3 2"/>
+      <use href="#test" x="108" y="92"/>
+      <path d="M135 -11v114M135 60h135" stroke="currentColor" fill="none"/>
+      <path d="M135 60l6 -4v8zM270 60l-6 -4v8z"/>
+      <text x="202.5" y="48" text-anchor="middle" font-size="15" font-weight="600">15 min saved</text>
+    </g>
+  </g>
+</svg>
