@@ -1,14 +1,17 @@
 # Orchestrate Progress
 
-An [agent skill](https://agentskills.io/) for deciding what to do next when several tasks compete for time, attention or the same resources.
+One [agent skill](https://agentskills.io/), two independent uses.
+
+- **[Coordination](skills/orchestrate-progress/SKILL.md)** — Spot delays early and keep independent work moving with one agent or a team.
+- **[GitHub workflow](skills/orchestrate-progress/references/github.md)** — Even for a single PR, follow repo rules, verify changes and resume work in a fresh chat.
 
 > Use orchestrate-progress to prepare Friday's pilot. We have two builds to check and one test device. Ask me before inviting testers.
 
-The [core](skills/orchestrate-progress/SKILL.md) identifies what could delay the goal and keeps independent work moving. It works with one agent or a team and needs no tracker. Waking up later, enforcing exclusive access and recovering from crashes require host support.
+Coordination needs no tracker. Scheduled wake-ups, exclusive access and crash recovery require host support.
 
 ## Install
 
-Both options include the [GitHub workflow](skills/orchestrate-progress/references/github.md). It applies to GitHub repository work, including small edits and reviews that need no coordination. If your agent misses it, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
+If your agent skips the GitHub workflow, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
 
 ### In ChatGPT
 
