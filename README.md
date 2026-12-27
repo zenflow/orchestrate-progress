@@ -1,10 +1,16 @@
 # Orchestrate Progress
 
-An [agent skill](https://agentskills.io/) for deciding what to do next when several tasks compete for time, attention or the same resources.
+An [agent skill](https://agentskills.io/) that optimizes for the **critical path** — the chain of tasks that determines how soon you can finish.
 
-> Use orchestrate-progress to prepare Friday's pilot. We have two builds to check and one test device. Ask me before inviting testers.
+Two builds. One runner. One test device. **Which build goes first?**
 
-The [core](skills/orchestrate-progress/SKILL.md) identifies what could delay the goal and keeps independent work moving. It works with one agent or a team and needs no tracker. Waking up later, enforcing exclusive access and recovering from crashes require host support.
+![Starting with B takes 24 minutes. Starting with A takes 16. Both schedules use the same runner and test device.](assets/build-order.svg)
+
+Both schedules overlap work. In this example, starting with A moves its ten-minute test off the critical path. It runs while B builds.
+
+**Same work. A third less time.**
+
+The [skill](skills/orchestrate-progress/SKILL.md) works with one agent or a team. No tracker required. Scheduled wake-ups, exclusive access and crash recovery depend on the host.
 
 ## Install
 
