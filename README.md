@@ -17,6 +17,10 @@ Both methods follow the latest [release](https://github.com/zenflow/orchestrate-
 
 If your agent skips the built-in GitHub workflow on routine edits or reviews, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
 
+You can also give standing permission there. Your host may still require approval for individual PRs.
+
+> You may mark any PR you opened as ready for review once the work is complete and all applicable checks pass on the latest commit.
+
 ### In ChatGPT
 
 If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the [install and update prompt](https://github.com/zenflow/skills/blob/main/docs/chatgpt.md) with `zenflow/orchestrate-progress` as the only repository.
