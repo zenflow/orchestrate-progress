@@ -1,6 +1,10 @@
 # Maintaining orchestrate-progress
 
-Read [README.md](README.md) and [the skill](skills/orchestrate-progress/SKILL.md) on the current branch before editing. For GitHub work, follow the [shared workflow](skills/orchestrate-progress/references/github.md). Treat example tasks as evaluation cases unless the user has asked for real execution.
+Follow the [shared maintenance instructions](https://github.com/zenflow/skills/blob/main/docs/maintain.md) for edits, PRs and releases. Read [README.md](README.md) and [the skill](skills/orchestrate-progress/SKILL.md) on the current branch before editing. For GitHub work, follow the [GitHub workflow](skills/orchestrate-progress/references/github.md). Report any instructions or checks you couldn't verify.
+
+Preserve unrelated work. Treat examples as tests unless the user requests real action. Never commit credentials or private data.
+
+Squash approved PRs with the checked PR title as the commit title. Include only intentional release highlights and footers. Verify the resulting commit and release run.
 
 ## Keep the scope clear
 
@@ -21,4 +25,4 @@ Define success before each trial. Use a fresh context, realistic inputs and a ne
 
 Separate simulated time, actual elapsed time and estimates. Report what was measured, including missing data. Avoid drawing performance conclusions from one run.
 
-After packaging changes, run `npx skills add . --list` from the repository root. Expect one skill named `orchestrate-progress`. Exercise installation in a disposable project, check that the relative reference resolves and confirm the core still works alone.
+After packaging changes, verify that a routine GitHub review uses the installed `references/github.md` and that a planning task still works with `SKILL.md` alone.

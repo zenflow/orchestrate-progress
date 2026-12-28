@@ -1,5 +1,6 @@
 ---
 name: orchestrate-progress
+license: MIT
 description: >-
   Plan, execute or resume work when dependencies, waits, scarce resources,
   parallel tasks or decisions materially affect completion. Also use for all GitHub

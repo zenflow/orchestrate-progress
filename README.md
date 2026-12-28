@@ -13,28 +13,23 @@ Coordination works with one agent or a team. No tracker required. Scheduled wake
 
 ## Install
 
+Both methods follow the latest [release](https://github.com/zenflow/orchestrate-progress/releases). To pin a version, use its tag, for example `zenflow/orchestrate-progress#v0.1.0`. Before the first release or to try unreleased changes, use `zenflow/orchestrate-progress#main`.
+
 If your agent skips the built-in GitHub workflow on routine edits or reviews, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
 
 ### In ChatGPT
 
-Paste into a chat with [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) and GitHub access.
-
-```text
-Install or update my personal ChatGPT skill orchestrate-progress from
-https://github.com/zenflow/orchestrate-progress/tree/main/skills/orchestrate-progress
-Use the entire folder from one commit. Update in place only if needed.
-Verify the installed files and report the source commit.
-```
+If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the [install and update prompt](https://github.com/zenflow/skills/blob/main/docs/chatgpt.md) with `zenflow/orchestrate-progress` as the only repository.
 
 ### In a project
 
-Run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) from the project root with Node.js and Git installed.
+With Node.js and Git installed, run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) from the project root for Codex and GitHub Copilot in VS Code.
 
 ```sh
-npx skills add zenflow/orchestrate-progress
+npx skills add "zenflow/orchestrate-progress#stable" --project --agent codex github-copilot --copy --yes
 ```
 
-Choose your agent and project scope if prompted. For manual installation, copy the [skill folder](skills/orchestrate-progress) into your agent's skills directory. Check it in to share the same revision with collaborators.
+Commit `.agents/skills/orchestrate-progress/` and `skills-lock.json` together. See the [project guide](https://github.com/zenflow/skills/blob/main/docs/project.md#update-skills) for updates.
 
 ## Does it help?
 
