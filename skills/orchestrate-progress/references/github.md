@@ -21,7 +21,11 @@ Search first. Where GitHub Issues is the backlog, reuse one issue per outcome ac
 
 Review the full diff against the intended base. Give the reviewer the outcome, evidence, unresolved risks and anything they need to check. Reference the issue. Use `Closes #123` only if merging resolves the entire issue.
 
-Permission to deliver a PR includes marking it ready for review unless instructed to keep it in draft. Once the work is complete and all applicable checks pass on the current head, mark the PR ready if it's still a draft. If separate approval is required and missing, ask once for that step. Verify the result on GitHub before reporting success or retrying. If blocked, say which PR remains in draft and why.
+Mark a draft ready for review when asked to deliver the PR or when standing user or project permission applies. Otherwise leave it in draft without asking. If permission depends on who opened it, look for evidence beyond a shared GitHub login.
+
+Respect explicit holds. Before acting, confirm the PR is an open draft, the work is complete and all applicable checks passed on the current head. Verify the result on GitHub before reporting or retrying, even after a timeout or rejection.
+
+If blocked, report the PR, its state and the specific reason. Ask once for any missing approval to mark that PR ready. If the host overlooked explicit permission, report the mismatch without asking for it again. Retry a rejected transition only when new authorization or evidence addresses the rejection.
 
 When asked to address PR feedback, check each outstanding comment against the current revision. Make and verify justified changes. Reply to each comment in its thread with what changed, why you disagree or what remains blocked. Leave resolution to the reviewer unless asked otherwise.
 

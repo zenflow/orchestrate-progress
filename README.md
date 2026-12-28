@@ -15,6 +15,10 @@ Coordination works with one agent or a team. No tracker required. Scheduled wake
 
 If your agent skips the built-in GitHub workflow on routine edits or reviews, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
 
+You can also give standing permission there. Your host may still require approval for individual PRs.
+
+> You may mark any PR you opened as ready for review once the work is complete and all applicable checks pass on the latest commit.
+
 ### In ChatGPT
 
 Paste into a chat with [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) and GitHub access.
