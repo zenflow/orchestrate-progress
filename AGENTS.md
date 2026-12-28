@@ -1,14 +1,17 @@
-# Maintaining orchestrate-progress
+# Maintaining this skill
 
-Follow the [shared maintenance instructions](https://github.com/zenflow/skills/blob/main/docs/maintain.md) for edits, PRs and releases. Read [README.md](README.md) and [the skill](skills/orchestrate-progress/SKILL.md) on the current branch before editing. For GitHub work, follow the [GitHub workflow](skills/orchestrate-progress/references/github.md). Report any instructions or checks you couldn't verify.
+Read and follow the [shared maintenance instructions](https://github.com/zenflow/skills/blob/main/docs/maintain.md) for edits, PRs and releases. Before editing, read `README.md` and the skill's `SKILL.md` on the current branch.
 
 Preserve unrelated work. Treat examples as tests unless the user requests real action. Never commit credentials or private data.
 
 Squash approved PRs with the checked PR title as the commit title. Include only intentional release highlights and footers. Verify the resulting commit and release run.
 
+If a guide is unavailable, report which instructions or checks you couldn't verify.
+
 ## Keep the scope clear
 
-- Put usage and installation in the README, agent instructions in the skill directory and maintenance guidance here.
+- For GitHub work, follow the [GitHub workflow](skills/orchestrate-progress/references/github.md).
+- Put usage and installation in the [README](README.md), agent instructions in [SKILL.md](skills/orchestrate-progress/SKILL.md) and its references, and maintenance guidance here.
 - Keep the core usable by one agent with no tracker, persistent storage, companion skill or background process. It should exploit available capabilities when worthwhile. Keep the GitHub workflow optional, usable on its own and subordinate to the consuming project's instructions.
 - Leave project-specific policies, work records and private evidence in their own projects.
 - Before adding a rule, distinguish missing guidance from a missing capability, missing evidence or failure to follow existing guidance. Prefer the smallest change that fixes a repeatable problem.
