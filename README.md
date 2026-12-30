@@ -13,17 +13,7 @@ Coordination works with one agent or a team. No tracker required. Scheduled wake
 
 ## Install
 
-Both methods follow the latest [release](https://github.com/zenflow/orchestrate-progress/releases). To pin a version, use its tag, for example `zenflow/orchestrate-progress#v0.1.0`. Before the first release or to try unreleased changes, use `zenflow/orchestrate-progress#main`.
-
-If your agent skips the built-in GitHub workflow on routine edits or reviews, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
-
-You can also give standing permission there. Your host may still require approval for individual PRs.
-
-> You may mark any PR you opened as ready for review once the work is complete and all applicable checks pass on the latest commit.
-
-### In ChatGPT
-
-If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the [install and update prompt](https://github.com/zenflow/skills/blob/main/docs/chatgpt.md) with `zenflow/orchestrate-progress` as the only repository.
+Both methods below follow the latest [release](https://github.com/zenflow/orchestrate-progress/releases/latest). To pin a version, use its tag, for example `zenflow/orchestrate-progress#v0.1.0`.
 
 ### In a project
 
@@ -34,6 +24,18 @@ npx skills add "zenflow/orchestrate-progress#stable" --project --agent codex git
 ```
 
 Commit `.agents/skills/orchestrate-progress/` and `skills-lock.json` together. See the [project guide](https://github.com/zenflow/skills/blob/main/docs/project.md#update-skills) for updates.
+
+### In ChatGPT
+
+If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the [install and update prompt](https://github.com/zenflow/skills/blob/main/docs/chatgpt.md) with `zenflow/orchestrate-progress` as the only repository.
+
+## Using the GitHub workflow
+
+If your agent skips the built-in GitHub workflow on routine edits or reviews, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
+
+You can also give standing permission there. Your host may still require approval for individual PRs.
+
+> You may mark any PR you opened as ready for review once the work is complete and all applicable checks pass on the latest commit.
 
 ## Does it help?
 
