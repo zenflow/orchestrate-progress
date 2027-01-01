@@ -19,6 +19,8 @@ This is a standard [Agent Skills](https://agentskills.io/specification) package.
 
 ## Using the GitHub workflow
 
+Search your chats for `owner/repo#123` to find discussions of an issue or pull request. Search for `Created owner/repo#123` to find the chat where your agent opened it.
+
 If your agent skips the built-in GitHub workflow on routine edits or reviews, add `For GitHub work, use orchestrate-progress.` to your ChatGPT instructions or the project's `AGENTS.md`.
 
 You can also give standing permission there. Your host may still require approval for individual PRs.

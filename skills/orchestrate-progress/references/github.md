@@ -2,6 +2,12 @@
 
 Follow the user's scope and the repository's instructions. Use only the steps the task needs. For a review-only request, leave the files and tracker unchanged.
 
+## Make references searchable
+
+- Write every issue and pull request reference as `owner/repo#number`. Link to the item when possible, keeping that exact text visible.
+- In your reply, include every issue and PR the user mentions, even in passing. Resolve URLs and shorthand from context. Never guess an ambiguous reference.
+- When you create an issue or PR, verify it and say `Created owner/repo#number` once per item. Link the whole phrase so it stays searchable in Markdown.
+
 ## Start or resume
 
 - Confirm the repository, visibility and intended base. Read the applicable `AGENTS.md` files, requirements and other local instructions. Check the latest base, relevant branches, issues, comments, pull requests and checks. Reconcile old handoffs with that evidence.
@@ -19,7 +25,7 @@ Search first. Where GitHub Issues is the backlog, reuse one issue per outcome ac
 
 ## Review and verify
 
-Review the full diff against the intended base. Give the reviewer the outcome, evidence, unresolved risks and anything they need to check. Reference the issue. Use `Closes #123` only if merging resolves the entire issue.
+Review the full diff against the intended base. Give the reviewer the outcome, evidence, unresolved risks and anything they need to check. Reference the issue. Use a closing keyword only if merging resolves the entire issue.
 
 Mark a draft ready for review when asked to deliver the PR or when standing user or project permission applies. Otherwise leave it in draft without asking. If permission depends on who opened it, look for evidence beyond a shared GitHub login.
 
