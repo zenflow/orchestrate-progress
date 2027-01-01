@@ -4,12 +4,13 @@ license: MIT
 description: >-
   Plan, execute or resume work when dependencies, waits, scarce resources,
   parallel tasks or decisions materially affect completion. Also use for all GitHub
-  repository work, including routine edits, issues and pull request reviews.
+  repository work, including routine edits and reviews, and for any mention of
+  a GitHub issue or pull request.
 ---
 
 # Orchestrate progress
 
-Follow the project's instructions. For GitHub work, apply the [GitHub workflow](references/github.md) when available, even on routine tasks. Use the steps below only when coordination matters.
+Follow the project's instructions. For GitHub work or references, apply the [GitHub workflow](references/github.md) when available, even on routine tasks. Use the steps below only when coordination matters.
 
 Respect the user's scope, priorities, authority, quality bar and budget. Spend modest extra effort for a meaningful speedup. Ask before making material tradeoffs.
 
